@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register | ResearchMind</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,20 +67,20 @@
             <form class="needs-validation" novalidate>
                 <div class="mb-3">
                     <label class="form-label fw-bold small">First Name</label>
-                    <input type="text" class="form-control py-2" placeholder="Elena" required>
+                    <input type="text" class="form-control py-3" placeholder="Elena" required>
                 </div>
                 <div class="mb-3">
                     <label class="form-label fw-bold small">Last Name</label>
-                    <input type="text" class="form-control py-2" placeholder="Vance" required>
+                    <input type="text" class="form-control py-3" placeholder="Vance" required>
                 </div>
                 <div class="mb-3">
                     <label class="form-label fw-bold small">Email Address</label>
-                    <input type="email" class="form-control py-2" placeholder="name@university.edu" required>
+                    <input type="email" class="form-control py-3" placeholder="name@university.edu" required>
                 </div>
                 <div class="mb-3">
                     <label class="form-label fw-bold small">Password</label>
                     <div class="input-group">
-                        <input type="password" class="form-control border-end-0 py-2" id="passwordInput" placeholder="Minimum 8 characters" required>
+                        <input type="password" class="form-control border-end-0 py-3" id="passwordInput" placeholder="Minimum 8 characters" required>
                         <button class="input-group-text bg-transparent border-start-0" type="button" id="togglePassword">
                             <i class="bi bi-eye text-muted"></i>
                         </button>
@@ -87,7 +88,7 @@
                 </div>
                 <div class="mb-4">
                     <label class="form-label fw-bold small">Research Focus</label>
-                    <select class="form-select py-2" required>
+                    <select class="form-select py-3" required>
                         <option value="" selected disabled>Select focus area</option>
                         <option>Academic Research</option>
                         <option>Market Research</option>
@@ -129,6 +130,10 @@
             </div>
         </div>
     </div>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
 
     <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard | ResearchMind</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,6 +139,11 @@
             display: flex;
             flex-direction: column;
             overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: var(--transition);
+        }
+        .builder-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
         }
         [data-theme="dark"] .builder-card {
             background: #0f172a;
@@ -155,15 +161,16 @@
         .question-type-btn {
             display: flex;
             align-items: center;
-            gap: 10px;
-            padding: 12px 15px;
+            gap: 12px;
+            padding: 14px 16px;
             background: #f8fafc;
             border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            margin-bottom: 10px;
-            font-size: 0.9rem;
+            border-radius: 14px;
+            margin-bottom: 12px;
+            font-size: 0.85rem;
+            font-weight: 500;
             cursor: grab;
-            transition: var(--transition);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
         [data-theme="dark"] .question-type-btn {
             background: rgba(255, 255, 255, 0.03);
@@ -173,7 +180,9 @@
         .question-type-btn:hover {
             border-color: var(--primary-color);
             color: var(--primary-color);
-            background: rgba(6, 182, 212, 0.05);
+            background: #fff;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(6, 182, 212, 0.1);
         }
         
         /* Analytics Styles */
@@ -200,6 +209,16 @@
             to { opacity: 1; transform: translateY(0); }
         }
         
+        @media (max-width: 1199.98px) {
+            .builder-container {
+                grid-template-columns: 240px 1fr;
+                gap: 15px;
+            }
+            .builder-container .builder-card:last-child {
+                grid-column: 1 / -1;
+            }
+        }
+
         @media (max-width: 991.98px) {
             .sidebar {
                 transform: translateX(-100%);
@@ -317,37 +336,29 @@
                     <div class="col-6 col-md-3">
                         <div class="stat-card">
                             <small class="text-muted d-block mb-1">Active Projects</small>
-                            <div class="d-flex align-items-center justify-content-between">
-                                <h3 class="fw-bold mb-0">12</h3>
-                                <span class="text-success small fw-bold d-none d-lg-block">+2 this week</span>
-                            </div>
+                            <h3 class="fw-bold mb-1">12</h3>
+                            <span class="text-success small fw-bold">+2 this week</span>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
                         <div class="stat-card">
                             <small class="text-muted d-block mb-1">Surveys Designed</small>
-                            <div class="d-flex align-items-center justify-content-between">
-                                <h3 class="fw-bold mb-0">48</h3>
-                                <span class="badge bg-primary-subtle text-primary d-none d-lg-block">All Time</span>
-                            </div>
+                            <h3 class="fw-bold mb-1">48</h3>
+                            <span class="badge bg-primary-subtle text-primary">All Time</span>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
                         <div class="stat-card">
                             <small class="text-muted d-block mb-1">Pilot Responses</small>
-                            <div class="d-flex align-items-center justify-content-between">
-                                <h3 class="fw-bold mb-0">1,240</h3>
-                                <div class="text-success small fw-bold d-none d-lg-block"><i class="bi bi-arrow-up"></i> 14%</div>
-                            </div>
+                            <h3 class="fw-bold mb-1">1,240</h3>
+                            <div class="text-success small fw-bold"><i class="bi bi-arrow-up"></i> 14%</div>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
                         <div class="stat-card">
                             <small class="text-muted d-block mb-1">Bias Score</small>
-                            <div class="d-flex align-items-center justify-content-between">
-                                <h3 class="fw-bold mb-0">94.2%</h3>
-                                <span class="badge bg-success d-none d-lg-block">Optimal</span>
-                            </div>
+                            <h3 class="fw-bold mb-1">94.2%</h3>
+                            <span class="badge bg-success">Optimal</span>
                         </div>
                     </div>
                 </div>
@@ -475,24 +486,27 @@
                             </div>
                         </div>
                     </div>
-                    <div class="builder-card p-3">
+                    <div class="builder-card p-4">
                         <h6 class="fw-bold mb-4">Logic & Flow</h6>
-                        <div class="mb-3">
-                            <label class="form-label small fw-bold">Skip Logic</label>
-                            <select class="form-select form-select-sm">
-                                <option>If Q1 = "Never"</option>
-                            </select>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label small fw-bold">Action</label>
-                            <select class="form-select form-select-sm">
-                                <option>Skip to Page 3</option>
-                            </select>
-                        </div>
-                        <hr>
-                        <div class="form-check form-switch small mb-2">
-                            <input class="form-check-input" type="checkbox" checked>
-                            <label class="form-check-label">Force Response</label>
+                        <div class="row g-3">
+                            <div class="col-md-4 col-lg-12">
+                                <label class="form-label small fw-bold">Skip Logic</label>
+                                <select class="form-select form-select-sm">
+                                    <option>If Q1 = "Never"</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4 col-lg-12">
+                                <label class="form-label small fw-bold">Action</label>
+                                <select class="form-select form-select-sm">
+                                    <option>Skip to Page 3</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4 col-lg-12">
+                                <div class="form-check form-switch small mt-lg-4">
+                                    <input class="form-check-input" type="checkbox" checked>
+                                    <label class="form-check-label">Force Response</label>
+                                </div>
+                            </div>
                         </div>
                         <button class="btn btn-primary w-100 mt-4">Save Changes</button>
                     </div>
@@ -700,12 +714,12 @@
                                 <input type="text" class="form-control form-control-sm rounded-pill" placeholder="Search conversations...">
                             </div>
                             <div class="overflow-auto h-100">
-                                <div class="p-3 border-bottom bg-primary bg-opacity-5 cursor-pointer">
+                                <div class="p-3 border-bottom bg-primary cursor-pointer text-white">
                                     <div class="d-flex gap-3 align-items-center">
                                         <img src="https://i.pravatar.cc/150?u=1" class="rounded-circle" style="width: 40px; height: 40px;">
                                         <div class="flex-grow-1">
-                                            <h6 class="fw-bold mb-0 small">Marco Rossi <span class="badge bg-danger rounded-pill float-end">1</span></h6>
-                                            <p class="small text-muted mb-0 text-truncate" style="max-width: 150px;">The pilot testing results look promising...</p>
+                                            <h6 class="fw-bold mb-0 small text-white">Marco Rossi <span class="badge bg-danger rounded-pill float-end">1</span></h6>
+                                            <p class="small text-white text-opacity-75 mb-0 text-truncate" style="max-width: 150px;">The pilot testing results look promising...</p>
                                         </div>
                                     </div>
                                 </div>
@@ -825,10 +839,10 @@
                             <h6 class="fw-bold mb-4">Account Preferences</h6>
                             <div class="mb-4">
                                 <label class="form-label small fw-bold">Theme Mode</label>
-                                <div class="d-flex gap-2">
-                                    <button class="btn btn-outline-primary btn-sm active">Auto</button>
-                                    <button class="btn btn-outline-primary btn-sm">Light</button>
-                                    <button class="btn btn-outline-primary btn-sm">Dark</button>
+                                <div class="d-flex gap-1 flex-nowrap">
+                                    <button class="btn btn-outline-primary btn-sm flex-fill px-0 active" style="font-size: 0.7rem;">Auto</button>
+                                    <button class="btn btn-outline-primary btn-sm flex-fill px-0" style="font-size: 0.7rem;">Light</button>
+                                    <button class="btn btn-outline-primary btn-sm flex-fill px-0" style="font-size: 0.7rem;">Dark</button>
                                 </div>
                             </div>
                             <hr>

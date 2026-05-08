@@ -315,6 +315,14 @@ h1, h2, h3, h4, h5, h6 {
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+[data-theme="dark"] .navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+[data-theme="dark"] .navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.92%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
 .navbar.sticky {
     padding: 0.8rem 0;
     background-color: var(--bg-body) !important;
@@ -1121,6 +1129,40 @@ footer .text-light {
 }
 
 @media (max-width: 991px) {
+    .philosophy-checklist,
+    .growth-checklist,
+    .service-checklist,
+    .pricing-checklist {
+        display: inline-block !important;
+        text-align: left;
+        width: fit-content;
+        margin: 0 auto 1.5rem !important;
+    }
+
+    .service-card-body,
+    .premium-card {
+        text-align: center;
+    }
+
+    .price-wrapper {
+        justify-content: center;
+    }
+
+    .philosophy-checklist li,
+    .growth-checklist li,
+    .service-checklist li,
+    .pricing-checklist li {
+        justify-content: flex-start !important;
+    }
+
+    .contact-card {
+        text-align: center;
+    }
+
+    .contact-info-header {
+        justify-content: center !important;
+    }
+
     .growth-cta-row .col-lg-7 {
         margin-top: 1.5rem;
     }
@@ -1241,5 +1283,75 @@ footer .text-light {
 .back-to-top:hover {
     filter: brightness(1.08);
     box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.2), 0 18px 40px -16px var(--primary-glow);
+    transform: translateY(-2px);
+}
+
+/* --- Accordion Dark Mode Fix --- */
+[data-theme="dark"] .accordion-item {
+    background-color: var(--bg-surface) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-main) !important;
+}
+
+[data-theme="dark"] .accordion-button {
+    background-color: var(--bg-surface) !important;
+    color: var(--text-main) !important;
+}
+
+[data-theme="dark"] .accordion-button:not(.collapsed) {
+    background-color: rgba(var(--primary-rgb), 0.15) !important;
+    color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .accordion-button::after {
+    filter: invert(1) brightness(200%);
+}
+
+[data-theme="dark"] .accordion-body {
+    color: var(--text-secondary) !important;
+}
+
+/* --- Blog Page Dark Mode Fixes --- */
+[data-theme="dark"] .card {
+    background-color: var(--bg-surface) !important;
+    border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .card h4 a {
+    color: var(--text-main) !important;
+}
+
+[data-theme="dark"] .input-group.bg-white {
+    background-color: var(--bg-surface) !important;
+    border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .input-group.bg-white input {
+    background-color: transparent !important;
+    color: var(--text-main) !important;
+}
+
+[data-theme="dark"] .input-group.bg-white input::placeholder {
+    color: var(--text-muted) !important;
+}
+
+/* --- Theme Aware Badges --- */
+.theme-badge {
+    background-color: var(--bg-alt);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    text-decoration: none;
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: var(--transition);
+    display: inline-block;
+}
+
+.theme-badge:hover {
+    background-color: var(--primary-color);
+    color: #fff !important;
+    border-color: var(--primary-color);
     transform: translateY(-2px);
 }

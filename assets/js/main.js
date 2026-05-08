@@ -31,7 +31,9 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function updateThemeIcon(isDark) {
+        if (!themeToggle) return;
         const icon = themeToggle.querySelector('i');
+        if (!icon) return;
         if (isDark) {
             icon.classList.replace('bi-moon-stars', 'bi-sun');
         } else {
@@ -86,13 +88,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // --- Sticky Navbar ---
     const navbar = document.querySelector('.navbar');
-    window.addEventListener('scroll', function() {
-        if (window.scrollY > 50) {
-            navbar.classList.add('sticky');
-        } else {
-            navbar.classList.remove('sticky');
-        }
-    });
+    if (navbar) {
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                navbar.classList.add('sticky');
+            } else {
+                navbar.classList.remove('sticky');
+            }
+        });
+    }
 
     // --- Form Validation (Simple) ---
     const forms = document.querySelectorAll('.needs-validation');

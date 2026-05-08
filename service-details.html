@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Details | ResearchMind</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <span class="card-icon me-2 mb-0" style="width: 35px; height: 35px; font-size: 1rem;">
+                    <i class="bi bi-graph-up-arrow"></i>
+                </span>
+                <span class="fw-bold text-secondary">Research<span class="text-primary">Mind</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="login.html" class="btn btn-primary">Login</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary ms-2" title="Dashboard">
+                        <i class="bi bi-grid-fill"></i>
+                    </a>
+                    <button class="btn btn-light ms-2" id="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                    <button class="btn btn-light" id="rtl-toggle" aria-label="Toggle RTL">
+                        <i class="bi bi-arrow-left-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header reveal-up">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="services.html">Services</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Questionnaire Design</li>
+                </ol>
+            </nav>
+            <h1 class="display-4 fw-bold">Questionnaire Design Methodology</h1>
+            <p class="lead text-muted">Advanced instrument development for reliable, bias-free data collection.</p>
+        </div>
+    </header>
+
+    <!-- Methodology Content -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <h2 class="mb-4">How We Approach Design</h2>
+                    <p class="text-muted">Our questionnaire design process is rooted in psychometrics and behavioral science. We don't just write questions; we design interactions that respect the respondent's time and cognitive resources while ensuring the researcher gets the exact data needed for their analysis.</p>
+                    
+                    <div class="my-5">
+                        <img src="assets/images/market-research.png" alt="Questionnaire Analysis" class="img-fluid rounded-4 mb-4">
+                    </div>
+
+                    <h3 class="mb-3">The Five Pillars of Our Design</h3>
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6">
+                            <div class="p-4 bg-light rounded-3">
+                                <h6 class="fw-bold">1. Construct Mapping</h6>
+                                <p class="small text-muted mb-0">Aligning each question with a specific research variable to avoid 'data noise'.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-4 bg-light rounded-3">
+                                <h6 class="fw-bold">2. Cognitive Load Reduction</h6>
+                                <p class="small text-muted mb-0">Simplifying syntax and using intuitive response scales to reduce fatigue.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-4 bg-light rounded-3">
+                                <h6 class="fw-bold">3. Bias Mitigation</h6>
+                                <p class="small text-muted mb-0">Neutral phrasing to eliminate social desirability and leading question bias.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-4 bg-light rounded-3">
+                                <h6 class="fw-bold">4. Technical Integrity</h6>
+                                <p class="small text-muted mb-0">Ensuring perfect rendering and logic triggers across all digital platforms.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="mb-4">Frequently Asked Questions</h3>
+                    <div class="accordion" id="methodologyFaq">
+                        <div class="accordion-item border-0 mb-3 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How long does the design process take?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#methodologyFaq">
+                                <div class="accordion-body text-muted">
+                                    A standard instrument design typically takes 5-10 business days, depending on the complexity of the logic and the number of constructs being measured.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 mb-3 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Do you support mobile-first surveys?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#methodologyFaq">
+                                <div class="accordion-body text-muted">
+                                    Yes, all our designs are mobile-optimized by default. We use 'thumb-friendly' response scales and ensure layout consistency across all screen sizes.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="premium-card bg-secondary text-white sticky-top" style="top: 100px;">
+                        <h4 class="text-white mb-4">Start Your Project</h4>
+                        <p class="small text-light text-opacity-75 mb-4">Book a 30-minute methodology consultation to discuss your research goals.</p>
+                        <form class="needs-validation" novalidate>
+                            <div class="mb-3">
+                                <input type="text" class="form-control bg-white bg-opacity-10 border-white border-opacity-10 text-white" placeholder="Full Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control bg-white bg-opacity-10 border-white border-opacity-10 text-white" placeholder="Email Address" required>
+                            </div>
+                            <div class="mb-4">
+                                <select class="form-select bg-white bg-opacity-10 border-white border-opacity-10 text-white" required>
+                                    <option value="" selected disabled>Select Research Type</option>
+                                    <option>Academic</option>
+                                    <option>Market Research</option>
+                                    <option>UX Research</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3">Book Consultation</button>
+                        </form>
+                        <hr class="my-4 border-white border-opacity-10">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="bi bi-shield-check text-accent h3 mb-0"></i>
+                            <small class="text-light text-opacity-50">Confidentiality and data security guaranteed.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Outcome</span>
+                <h2 class="section-title">What You Receive</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="bg-white p-4 rounded-4 text-center shadow-sm">
+                        <i class="bi bi-file-earmark-text text-primary h1 d-block mb-3"></i>
+                        <h6 class="fw-bold">Draft Document</h6>
+                        <p class="small text-muted mb-0">Full text of all questions and response options.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bg-white p-4 rounded-4 text-center shadow-sm">
+                        <i class="bi bi-diagram-3 text-primary h1 d-block mb-3"></i>
+                        <h6 class="fw-bold">Logic Map</h6>
+                        <p class="small text-muted mb-0">Visual flowchart of all branching and skip triggers.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bg-white p-4 rounded-4 text-center shadow-sm">
+                        <i class="bi bi-check2-square text-primary h1 d-block mb-3"></i>
+                        <h6 class="fw-bold">Validation Report</h6>
+                        <p class="small text-muted mb-0">Summary of pilot test results and bias audit findings.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bg-white p-4 rounded-4 text-center shadow-sm">
+                        <i class="bi bi-file-earmark-code text-primary h1 d-block mb-3"></i>
+                        <h6 class="fw-bold">Platform Export</h6>
+                        <p class="small text-muted mb-0">Ready-to-import files for Qualtrics, SurveyMonkey, etc.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="footer-logo d-flex align-items-center mb-4 text-decoration-none" href="index.html">
+                        <span class="card-icon me-2 mb-0" style="width: 35px; height: 35px; font-size: 1rem;">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </span>
+                        <span class="fw-bold h4 mb-0 text-secondary">Research<span class="text-primary">Mind</span></span>
+                    </a>
+                    <p class="text-light text-opacity-75 mb-4">Premium survey design and research consultancy for academics and corporate teams worldwide. Precision-driven methodology for reliable data.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="services.html" class="footer-link">Services</a>
+                    <a href="portfolio.html" class="footer-link">Portfolio</a>
+                    <a href="blog.html" class="footer-link">Research Blog</a>
+                    <a href="pricing.html" class="footer-link">Pricing</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Services</h5>
+                    <a href="service-details.html" class="footer-link">Questionnaire Design</a>
+                    <a href="service-details.html" class="footer-link">Logic Development</a>
+                    <a href="service-details.html" class="footer-link">Pilot Testing</a>
+                    <a href="service-details.html" class="footer-link">Bias Reduction</a>
+                    <a href="service-details.html" class="footer-link">Data Analysis</a>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <p class="text-light text-opacity-75 small">Get research insights and methodology tips.</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email address">
+                            <button class="btn btn-primary" type="button">Join</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 border-white border-opacity-10">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0">&copy; 2026 ResearchMind. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#" class="text-light text-opacity-50 small me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-opacity-50 small">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+

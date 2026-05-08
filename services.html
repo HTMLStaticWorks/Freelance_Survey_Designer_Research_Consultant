@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | ResearchMind</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <span class="card-icon me-2 mb-0" style="width: 35px; height: 35px; font-size: 1rem;">
+                    <i class="bi bi-graph-up-arrow"></i>
+                </span>
+                <span class="fw-bold text-secondary">Research<span class="text-primary">Mind</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="login.html" class="btn btn-primary">Login</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary btn-icon ms-2" title="Dashboard">
+                        <i class="bi bi-grid-fill"></i>
+                    </a>
+                    <button class="btn btn-light btn-icon ms-2" id="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                    <button class="btn btn-light btn-icon" id="rtl-toggle" aria-label="Toggle RTL">
+                        <i class="bi bi-arrow-left-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header reveal-up">
+        <div class="container text-center">
+            <span class="section-subtitle">Our Services</span>
+            <h1 class="display-4 fw-bold mb-3"><span class="text-gradient">Comprehensive</span> Research Solutions</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 700px;">From initial drafting to final data delivery, we handle every aspect of the research instrument lifecycle.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="section-padding bg-white reveal-up">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="premium-card service-card d-flex flex-column">
+                        <img src="assets/images/service-1.png" alt="Questionnaire Design" class="service-image">
+                        <div class="service-card-body">
+                            <h4 class="mb-3">Questionnaire Design</h4>
+                            <p class="text-muted flex-grow-1">Strategic development of survey questions that maximize response accuracy and minimize respondent cognitive load.</p>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Construct alignment</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Response scale optimization</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Visual layout design</li>
+                            </ul>
+                            <a href="service-details.html" class="btn btn-outline-primary w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="premium-card service-card d-flex flex-column">
+                        <img src="assets/images/service-2.png" alt="Survey Logic" class="service-image">
+                        <div class="service-card-body">
+                            <h4 class="mb-3">Survey Logic Development</h4>
+                            <p class="text-muted flex-grow-1">Implementation of advanced branching, piping, and conditional triggers for a dynamic respondent experience.</p>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Complex skip logic</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Dynamic piping</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Custom JS triggers</li>
+                            </ul>
+                            <a href="service-details.html" class="btn btn-outline-primary w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="premium-card service-card d-flex flex-column">
+                        <img src="assets/images/service-3.png" alt="Pilot Testing" class="service-image">
+                        <div class="service-card-body">
+                            <h4 class="mb-3">Pilot Survey Testing</h4>
+                            <p class="text-muted flex-grow-1">Rigorous pre-launch testing to ensure technical stability and conceptual clarity before the live launch.</p>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Browser compatibility</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Stress path testing</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> UI/UX audit</li>
+                            </ul>
+                            <a href="service-details.html" class="btn btn-outline-primary w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="premium-card service-card d-flex flex-column">
+                        <img src="assets/images/service-4.png" alt="Bias Reduction" class="service-image">
+                        <div class="service-card-body">
+                            <h4 class="mb-3">Bias Reduction Consulting</h4>
+                            <p class="text-muted flex-grow-1">Audit of existing survey instruments to identify and mitigate social desirability, framing, and ordering biases.</p>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Language neutral auditing</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Order effect mitigation</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Response bias analysis</li>
+                            </ul>
+                            <a href="service-details.html" class="btn btn-outline-primary w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="premium-card service-card d-flex flex-column">
+                        <img src="assets/images/service-5.png" alt="Market Research" class="service-image">
+                        <div class="service-card-body">
+                            <h4 class="mb-3">Market Research Surveys</h4>
+                            <p class="text-muted flex-grow-1">Custom market research tools designed for rapid deployment without sacrificing data integrity.</p>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Competitive analysis</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> NPS & CSAT instruments</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Persona validation</li>
+                            </ul>
+                            <a href="service-details.html" class="btn btn-outline-primary w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="premium-card service-card d-flex flex-column">
+                        <img src="assets/images/service-6.png" alt="Academic Instruments" class="service-image">
+                        <div class="service-card-body">
+                            <h4 class="mb-3">Academic Instruments</h4>
+                            <p class="text-muted flex-grow-1">Specialized support for institutional researchers, ensuring compliance with IRB standards and academic rigor.</p>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Psychometric validation</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> IRB compliance audit</li>
+                                <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Longitudinal tracking</li>
+                            </ul>
+                            <a href="service-details.html" class="btn btn-outline-primary w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. Unique Section: Elite Methodology Audit -->
+    <section class="section-padding bg-alt overflow-hidden">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="reveal-up position-relative">
+                        <div class="audit-visual-wrapper">
+                            <img src="assets/images/portfolio-data.png" alt="Audit Visual" class="img-fluid rounded-5 shadow-lg border border-white border-opacity-10">
+                            <div class="audit-overlay-card reveal-up" style="transition-delay: 0.4s;">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="reveal-up">
+                        <span class="section-subtitle">Deep Audit</span>
+                        <h2 class="mb-4">Elite <span class="text-gradient">Methodology</span> Health Audit</h2>
+                        <p class="text-muted mb-4">We don't just build new instruments; we perform surgery on existing ones. Our elite audit service identifies structural weaknesses, leading questions, and cognitive load imbalances that compromise your data integrity.</p>
+                        
+                        <div class="audit-feature-list">
+                            <div class="d-flex gap-3 mb-4 audit-feature-item">
+                                <div class="audit-icon-box bg-primary bg-opacity-10 text-primary">
+                                    <i class="bi bi-search"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Construct Validity Check</h6>
+                                    <p class="small text-muted mb-0">Verifying that your questions actually measure what they claim to measure.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3 mb-4 audit-feature-item">
+                                <div class="audit-icon-box bg-accent bg-opacity-10 text-accent" style="color: #14b8a6;">
+                                    <i class="bi bi-layers-half"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Response Scale Optimization</h6>
+                                    <p class="small text-muted mb-0">Fine-tuning Likert and interval scales for maximum sensitivity and reliability.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3 audit-feature-item">
+                                <div class="audit-icon-box bg-warning bg-opacity-10 text-warning">
+                                    <i class="bi bi-translate"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Cross-Cultural Equivalence</h6>
+                                    <p class="small text-muted mb-0">Ensuring semantic parity across global respondent demographics.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Unique Section: Institutional Data Integrity -->
+    <section class="section-padding bg-white overflow-hidden">
+        <div class="container">
+            <div class="section-header text-center mx-auto" style="max-width: 800px;">
+                <span class="section-subtitle">Data Security</span>
+                <h2 class="section-title">Institutional <span class="text-gradient">Data Integrity</span> & Sovereignty</h2>
+                <p class="text-muted">High-stakes research requires more than just good questions; it requires a fortress for your data. We provide institutional-grade security protocols for academic and corporate research data.</p>
+            </div>
+            
+            <div class="row g-4 mt-2">
+                <div class="col-lg-4">
+                    <div class="premium-card integrity-card h-100 text-center p-5 reveal-up">
+                        <div class="integrity-icon mb-4 mx-auto">
+                            <i class="bi bi-shield-lock-fill"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">End-to-End Encryption</h5>
+                        <p class="small text-muted mb-0">All survey responses are encrypted at the moment of submission, ensuring total respondent anonymity and data security.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="premium-card integrity-card h-100 text-center p-5 reveal-up" style="transition-delay: 0.2s;">
+                        <div class="integrity-icon mb-4 mx-auto" style="background: rgba(20, 184, 166, 0.1); color: #14b8a6;">
+                            <i class="bi bi-bank2"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">IRB Compliance Vault</h5>
+                        <p class="small text-muted mb-0">Pre-configured documentation and data handling protocols that meet the strictest Institutional Review Board standards.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="premium-card integrity-card h-100 text-center p-5 reveal-up" style="transition-delay: 0.4s;">
+                        <div class="integrity-icon mb-4 mx-auto" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b;">
+                            <i class="bi bi-server"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Data Sovereignty</h5>
+                        <p class="small text-muted mb-0">Choose where your data lives. We support regional data hosting to comply with local privacy laws and corporate mandates.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-5 text-center reveal-up">
+                <div class="lab-image-wrapper mx-auto" style="max-width: 900px;">
+                    <img src="assets/images/academic-research.png" alt="Integrity Visual" class="img-fluid rounded-5 shadow-lg border border-white border-opacity-10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="footer-logo d-flex align-items-center mb-4 text-decoration-none" href="index.html">
+                        <span class="card-icon me-2 mb-0" style="width: 35px; height: 35px; font-size: 1rem;">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </span>
+                        <span class="fw-bold h4 mb-0 text-secondary">Research<span class="text-primary">Mind</span></span>
+                    </a>
+                    <p class="text-light text-opacity-75 mb-4">Premium survey design and research consultancy for academics and corporate teams worldwide. Precision-driven methodology for reliable data.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="services.html" class="footer-link">Services</a>
+                    <a href="portfolio.html" class="footer-link">Portfolio</a>
+                    <a href="blog.html" class="footer-link">Research Blog</a>
+                    <a href="pricing.html" class="footer-link">Pricing</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Services</h5>
+                    <a href="service-details.html" class="footer-link">Questionnaire Design</a>
+                    <a href="service-details.html" class="footer-link">Logic Development</a>
+                    <a href="service-details.html" class="footer-link">Pilot Testing</a>
+                    <a href="service-details.html" class="footer-link">Bias Reduction</a>
+                    <a href="service-details.html" class="footer-link">Data Analysis</a>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <p class="text-light text-opacity-75 small">Get research insights and methodology tips.</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email address">
+                            <button class="btn btn-primary" type="button">Join</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 border-white border-opacity-10">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0">&copy; 2026 ResearchMind. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#" class="text-light text-opacity-50 small me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-opacity-50 small">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+

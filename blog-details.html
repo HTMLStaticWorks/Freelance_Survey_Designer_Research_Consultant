@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Details | ResearchMind</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <span class="card-icon me-2 mb-0" style="width: 35px; height: 35px; font-size: 1rem;">
+                    <i class="bi bi-graph-up-arrow"></i>
+                </span>
+                <span class="fw-bold text-secondary">Research<span class="text-primary">Mind</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="login.html" class="btn btn-primary">Login</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary ms-2" title="Dashboard">
+                        <i class="bi bi-grid-fill"></i>
+                    </a>
+                    <button class="btn btn-light ms-2" id="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                    <button class="btn btn-light" id="rtl-toggle" aria-label="Toggle RTL">
+                        <i class="bi bi-arrow-left-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Details Header -->
+    <header class="page-header reveal-up">
+        <div class="container text-center">
+            <div class="mb-4 d-flex align-items-center justify-content-center gap-3">
+                <span class="badge bg-primary px-3 py-2 rounded-pill">Methodology</span>
+                <small class="text-muted">8 min read • Oct 24, 2023</small>
+            </div>
+            <h1 class="display-4 fw-bold mb-4 mx-auto" style="max-width: 800px;">Mitigating Social Desirability Bias in Digital Surveys</h1>
+            <div class="d-flex align-items-center justify-content-center gap-3">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author" class="rounded-circle" style="width: 50px; height: 50px; object-fit: cover;">
+                <div class="text-start">
+                    <h6 class="mb-0 fw-bold">Dr. Elena Vance</h6>
+                    <small class="text-muted">Lead Research Consultant</small>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="row g-5 justify-content-center">
+                <div class="col-lg-8">
+                    <img src="assets/images/blog-bias.png" alt="Blog Featured" class="img-fluid rounded-4 mb-5 shadow-sm">
+                    
+                    <div class="article-body text-secondary" style="font-size: 1.1rem; line-height: 1.8;">
+                        <p>Social desirability bias occurs when respondents provide answers they believe are more socially acceptable, rather than their true feelings or behaviors. In the world of digital research, this can lead to significantly skewed data, especially when dealing with sensitive topics like healthcare habits, financial status, or workplace ethics.</p>
+                        
+                        <h2 class="text-secondary fw-bold mt-5 mb-4">The Psychology of 'Looking Good'</h2>
+                        <p>Even in anonymous digital environments, the human desire for validation persists. Respondents often 'self-censor' or 'hero-size' their answers. For example, in a study about recycling habits, self-reported data often exceeds actual behavior by as much as 40%.</p>
+                        
+                        <blockquote class="p-4 bg-light rounded-4 border-start border-primary border-4 my-5 fst-italic">
+                            "Data is only as honest as the environment in which it is collected. If your survey feels judgmental, your data will be fictional."
+                        </blockquote>
+
+                        <h2 class="text-secondary fw-bold mt-5 mb-4">Three Strategies for Mitigation</h2>
+                        
+                        <h4 class="fw-bold mt-4">1. Indirect Questioning</h4>
+                        <p>Instead of asking "How often do you recycle?", try asking "How common is recycling in your neighborhood?". By projecting the behavior onto a third party, respondents feel less personal pressure and provide more realistic estimates.</p>
+                        
+                        <h4 class="fw-bold mt-4">2. The 'Forgiving' Intro</h4>
+                        <p>Precede sensitive questions with a statement that normalizes the behavior. Example: "Many people find it difficult to save money every month. How often do you find yourself..." This reduces the stigma associated with 'undesirable' answers.</p>
+
+                        <h4 class="fw-bold mt-4">3. Balanced Response Scales</h4>
+                        <p>Avoid scales that lead the respondent toward a 'positive' end. Use neutral anchors and ensure that 'neutral' or 'I don't know' options are clearly available to prevent forced-choice bias.</p>
+                    </div>
+
+                    <hr class="my-5">
+
+                    <!-- Tags -->
+                    <div class="d-flex align-items-center gap-2 mb-5">
+                        <span class="fw-bold me-2">Tags:</span>
+                        <a href="#" class="badge bg-light text-dark border text-decoration-none">Psychology</a>
+                        <a href="#" class="badge bg-light text-dark border text-decoration-none">Survey Design</a>
+                        <a href="#" class="badge bg-light text-dark border text-decoration-none">Data Quality</a>
+                    </div>
+
+                </div>
+
+                <!-- Related Posts Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <h5 class="fw-bold mb-4">Related Articles</h5>
+                        <div class="d-flex flex-column gap-4">
+                            <a href="#" class="text-decoration-none group d-flex gap-3 align-items-center">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="rounded-3" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div>
+                                    <h6 class="text-secondary fw-bold mb-1 small">Mobile-First Survey Layouts</h6>
+                                    <small class="text-muted">Oct 18, 2023</small>
+                                </div>
+                            </a>
+                            <a href="#" class="text-decoration-none group d-flex gap-3 align-items-center">
+                                <img src="assets/images/blog-viz.png" alt="Likert scale visualization" class="rounded-3" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div>
+                                    <h6 class="text-secondary fw-bold mb-1 small">The Science of Likert Scales</h6>
+                                    <small class="text-muted">Oct 12, 2023</small>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="p-4 bg-secondary rounded-4 text-white mt-5">
+                            <h5 class="text-white mb-3">Download Guide</h5>
+                            <p class="small text-light text-opacity-75 mb-4">Get our free 50-page guide on bias reduction strategies.</p>
+                            <button class="btn btn-outline-light w-100 fw-bold">Download PDF</button>
+                        </div>
+
+                        <div class="p-4 bg-light rounded-4 border mt-4">
+                            <h6 class="fw-bold mb-3">In This Article</h6>
+                            <ul class="list-unstyled small mb-0">
+                                <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">The Psychology of 'Looking Good'</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Three Strategies for Mitigation</a></li>
+                                <li><a href="#" class="text-decoration-none text-secondary">Balanced Response Scales</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="p-4 bg-white rounded-4 border mt-4 shadow-sm">
+                            <h6 class="fw-bold mb-3">Need an Expert Audit?</h6>
+                            <p class="small text-muted mb-4">Get a rapid review of your questionnaire for bias, scale balance, and clarity before launch.</p>
+                            <a href="contact.html" class="btn btn-outline-primary w-100 fw-bold">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="footer-logo d-flex align-items-center mb-4 text-decoration-none" href="index.html">
+                        <span class="card-icon me-2 mb-0" style="width: 35px; height: 35px; font-size: 1rem;">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </span>
+                        <span class="fw-bold h4 mb-0 text-secondary">Research<span class="text-primary">Mind</span></span>
+                    </a>
+                    <p class="text-light text-opacity-75 mb-4">Premium survey design and research consultancy for academics and corporate teams worldwide. Precision-driven methodology for reliable data.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="services.html" class="footer-link">Services</a>
+                    <a href="portfolio.html" class="footer-link">Portfolio</a>
+                    <a href="blog.html" class="footer-link">Research Blog</a>
+                    <a href="pricing.html" class="footer-link">Pricing</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Services</h5>
+                    <a href="service-details.html" class="footer-link">Questionnaire Design</a>
+                    <a href="service-details.html" class="footer-link">Logic Development</a>
+                    <a href="service-details.html" class="footer-link">Pilot Testing</a>
+                    <a href="service-details.html" class="footer-link">Bias Reduction</a>
+                    <a href="service-details.html" class="footer-link">Data Analysis</a>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <p class="text-light text-opacity-75 small">Get research insights and methodology tips.</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email address">
+                            <button class="btn btn-primary" type="button">Join</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 border-white border-opacity-10">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0">&copy; 2026 ResearchMind. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#" class="text-light text-opacity-50 small me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-opacity-50 small">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+

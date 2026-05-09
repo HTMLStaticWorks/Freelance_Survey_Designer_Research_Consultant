@@ -1317,6 +1317,7 @@ footer .text-light {
     border-color: var(--border-color) !important;
 }
 
+[data-theme="dark"] .card h4,
 [data-theme="dark"] .card h4 a {
     color: var(--text-main) !important;
 }
@@ -1354,4 +1355,41 @@ footer .text-light {
     color: #fff !important;
     border-color: var(--primary-color);
     transform: translateY(-2px);
+}
+
+/* --- Blog Sidebar Categories Visibility Fixes --- */
+.list-group-item-action {
+    color: var(--text-secondary) !important;
+    transition: var(--transition);
+}
+
+.list-group-item-action:hover {
+    color: var(--primary-color) !important;
+    padding-left: 10px !important;
+}
+
+.list-group-item-action.active {
+    color: var(--text-main) !important;
+    font-weight: 700;
+}
+
+/* Light Mode Specific: Ensure active 'All Topics' is black/visible */
+html:not([data-theme="dark"]) .list-group-item-action.active {
+    color: #000000 !important;
+}
+
+/* Dark Mode Specific: Ensure other topics and numbers are white */
+[data-theme="dark"] .list-group-item-action {
+    color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .list-group-item-action.active,
+[data-theme="dark"] .list-group-item-action.active span {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .list-group-item .badge.bg-light {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }

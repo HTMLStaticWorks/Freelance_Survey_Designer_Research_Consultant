@@ -708,7 +708,7 @@
             <!-- SECTION: MESSAGES -->
             <section id="messages-section" class="dashboard-section">
                 <div class="row g-4" style="height: 600px;">
-                    <div class="col-lg-4 border-end">
+                    <div class="col-xl-4 col-lg-5 border-end">
                         <div class="stat-card p-0 overflow-hidden h-100">
                             <div class="p-3 border-bottom">
                                 <input type="text" class="form-control form-control-sm rounded-pill" placeholder="Search conversations...">
@@ -716,26 +716,31 @@
                             <div class="overflow-auto h-100">
                                 <div class="p-3 border-bottom bg-primary cursor-pointer text-white">
                                     <div class="d-flex gap-3 align-items-center">
-                                        <img src="https://i.pravatar.cc/150?u=1" class="rounded-circle" style="width: 40px; height: 40px;">
-                                        <div class="flex-grow-1">
-                                            <h6 class="fw-bold mb-0 small text-white">Marco Rossi <span class="badge bg-danger rounded-pill float-end">1</span></h6>
-                                            <p class="small text-white text-opacity-75 mb-0 text-truncate" style="max-width: 150px;">The pilot testing results look promising...</p>
+                                        <img src="https://i.pravatar.cc/150?u=1" class="rounded-circle" style="width: 40px; height: 40px; flex-shrink: 0;">
+                                        <div class="flex-grow-1" style="min-width: 0;">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                                <h6 class="fw-bold mb-0 small text-white text-truncate">Marco Rossi</h6>
+                                                <span class="badge bg-danger rounded-pill flex-shrink-0 ms-2">1</span>
+                                            </div>
+                                            <p class="small text-white text-opacity-75 mb-0 text-truncate">Testing result looks good...</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="p-3 border-bottom cursor-pointer">
                                     <div class="d-flex gap-3 align-items-center">
-                                        <img src="https://i.pravatar.cc/150?u=2" class="rounded-circle" style="width: 40px; height: 40px;">
-                                        <div class="flex-grow-1">
-                                            <h6 class="fw-bold mb-0 small">Sarah Jenkins</h6>
-                                            <p class="small text-muted mb-0 text-truncate" style="max-width: 150px;">Can you review the Q12 logic branch?</p>
+                                        <img src="https://i.pravatar.cc/150?u=2" class="rounded-circle" style="width: 40px; height: 40px; flex-shrink: 0;">
+                                        <div class="flex-grow-1" style="min-width: 0;">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                                <h6 class="fw-bold mb-0 small text-truncate">Sarah Jenkins</h6>
+                                            </div>
+                                            <p class="small text-muted mb-0 text-truncate">Can you review Q12 logic?</p>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-8">
+                    <div class="col-xl-8 col-lg-7">
                         <div class="stat-card d-flex flex-column h-100">
                             <div class="p-3 border-bottom d-flex justify-content-between align-items-center">
                                 <div class="d-flex align-items-center gap-3">

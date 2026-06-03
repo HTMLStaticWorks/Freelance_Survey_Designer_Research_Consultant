@@ -844,6 +844,10 @@ footer .text-light {
     color: var(--text-muted) !important;
 }
 
+.footer-logo .fw-bold {
+    font-size: 1.25rem;
+}
+
 .footer-link {
     color: var(--text-muted);
     transition: var(--transition);

@@ -217,6 +217,14 @@
     white-space: normal;
 }
 
+[dir="rtl"] .premium-card > .badge.position-absolute.top-0.start-50.translate-middle {
+    right: 50% !important;
+    left: auto !important;
+    transform: translate(50%, -50%) !important;
+    white-space: nowrap;
+    min-width: max-content;
+}
+
 [dir="rtl"] .filter-nav,
 [dir="rtl"] .portfolio-filter {
     direction: rtl;
@@ -284,6 +292,10 @@
 [dir="rtl"] .auth-actions {
     right: auto;
     left: 20px;
+}
+
+[dir="rtl"] .auth-page input[type="email"].form-control {
+    text-align: right;
 }
 
 [dir="rtl"] .footer-link:hover,

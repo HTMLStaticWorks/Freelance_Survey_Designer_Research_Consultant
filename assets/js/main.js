@@ -45,6 +45,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const rtlToggle = document.getElementById('rtl-toggle');
     const currentDir = localStorage.getItem('dir') || 'ltr';
 
+    if (rtlToggle && !rtlToggle.querySelector('.bi-arrow-left-right')) {
+        rtlToggle.innerHTML = '<i class="bi bi-arrow-left-right"></i>';
+    }
+
     if (currentDir === 'rtl') {
         document.documentElement.setAttribute('dir', 'rtl');
         loadRTLStyles();
@@ -66,19 +70,27 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function loadRTLStyles() {
-        // Bootstrap RTL CDN
-        const link = document.createElement('link');
-        link.rel = 'stylesheet';
-        link.href = 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css';
-        link.id = 'bootstrap-rtl';
-        document.head.appendChild(link);
-        
-        // Custom RTL adjustments
-        const customRtl = document.createElement('link');
-        customRtl.rel = 'stylesheet';
-        customRtl.href = 'assets/css/rtl.css';
-        customRtl.id = 'custom-rtl';
-        document.head.appendChild(customRtl);
+        if (!document.getElementById('bootstrap-rtl')) {
+            const bootstrapRtl = document.createElement('link');
+            bootstrapRtl.rel = 'stylesheet';
+            bootstrapRtl.href = 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css';
+            bootstrapRtl.id = 'bootstrap-rtl';
+
+            const customStylesheet = document.querySelector('link[href*="assets/css/style.css"]');
+            if (customStylesheet) {
+                document.head.insertBefore(bootstrapRtl, customStylesheet);
+            } else {
+                document.head.appendChild(bootstrapRtl);
+            }
+        }
+
+        if (!document.getElementById('custom-rtl')) {
+            const customRtl = document.createElement('link');
+            customRtl.rel = 'stylesheet';
+            customRtl.href = 'assets/css/rtl.css';
+            customRtl.id = 'custom-rtl';
+            document.head.appendChild(customRtl);
+        }
     }
 
     function unloadRTLStyles() {
